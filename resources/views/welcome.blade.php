@@ -27,6 +27,15 @@
 
 <hr>
 
+<h2>🎓 Formations</h2>
+
+<a href="/formations">➡ Liste des formations</a>
+<br><br>
+
+<a href="/formations/create">➕ Ajouter formation</a>
+
+<hr>
+
 <h3>Bienvenue 👨‍💻</h3>
 
 </body>

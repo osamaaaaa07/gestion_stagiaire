@@ -19,6 +19,14 @@ Prenom:
 Age:
 <input type="number" name="age"><br><br>
 
+Formation:
+<select name="formation_id" required>
+    <option value="">— Choisir une formation —</option>
+    @foreach($formations as $formation)
+        <option value="{{ $formation->id }}">{{ $formation->name }}</option>
+    @endforeach
+</select><br><br>
+
 <h4>Choisir Modules</h4>
 
 @foreach($modules as $module)

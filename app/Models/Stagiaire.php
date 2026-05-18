@@ -6,7 +6,12 @@ use Illuminate\Database\Eloquent\Model;
 
 class Stagiaire extends Model
 {
-    protected $fillable = ['nom','prenom','age'];
+    protected $fillable = ['nom', 'prenom', 'age', 'formation_id'];
+
+    public function formation()
+    {
+        return $this->belongsTo(Formation::class);
+    }
 
     public function modules()
     {
